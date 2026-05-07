@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "VulkanMemoryAllocator",
+        "License": "MIT",
+        "License File": "LICENSE.txt",
+        "Version Number": "cb0597213b0fcb999caa9ed08c2f88dc45eb7d50",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator@cb0597213b0fcb999caa9ed08c2f88dc45eb7d50",
+        "Description": "第三方软件vulkan_memory_allocator，Vulkan内存分配管理器"
+    }
+]
